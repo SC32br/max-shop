@@ -1,16 +1,42 @@
 .main {
   flex: 1;
-  padding: 20px 16px 32px;
+  padding: 20px 16px 24px;
 }
 
 .hero {
-  text-align: center;
-  margin-bottom: 28px;
+  margin-bottom: 22px;
+}
+
+.pills {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  border: 1px solid var(--card-border);
+  background: var(--surface-2);
+  color: var(--text-primary);
+  padding: 9px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.pillActive {
+  background: #2d1d45;
+  color: #fff;
+  border-color: #2d1d45;
 }
 
 .title {
-  margin: 0 0 8px;
-  font-size: 2rem;
+  margin: 0 0 6px;
+  font-size: 1.95rem;
   font-weight: 800;
   opacity: 0;
   transform: translateY(12px) scale(0.98);
@@ -23,9 +49,9 @@
 }
 
 .subtitle {
-  margin: 0 0 4px;
-  font-size: 1.1rem;
-  color: var(--link-color);
+  margin: 0 0 6px;
+  font-size: 1rem;
+  color: var(--text-secondary);
   opacity: 0;
   transform: translateY(8px);
   transition: opacity 0.4s ease-out 0.1s, transform 0.4s ease-out 0.1s;
@@ -38,7 +64,8 @@
 
 .greeting {
   margin: 0;
-  font-size: 1rem;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
   opacity: 0;
   transform: translateY(8px);
   transition: opacity 0.4s ease-out 0.2s, transform 0.4s ease-out 0.2s;
@@ -62,55 +89,72 @@
 .bento {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 12px;
-  max-width: 480px;
-  margin: 0 auto 28px;
+  gap: 14px;
+  margin: 0 auto 24px;
 }
 
 .bentoCard {
+  position: relative;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  min-height: 88px;
-  padding: 16px;
-  background: var(--card-bg);
+  justify-content: flex-end;
+  min-height: 120px;
+  padding: 14px;
+  background: linear-gradient(155deg, var(--surface-2) 0%, var(--card-bg) 100%);
   border: 1px solid var(--card-border);
-  border-radius: 16px;
+  border-radius: 22px;
   text-decoration: none;
   color: var(--text-primary);
-  transition: box-shadow 0.2s, transform 0.15s;
+  box-shadow: 0 8px 22px rgba(17, 20, 30, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .bentoCard:hover {
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 12px 28px rgba(17, 20, 30, 0.15);
   transform: translateY(-2px);
+}
+
+.bentoImage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.3;
 }
 
 .bentoCardLarge {
   grid-column: span 2;
-  min-height: 100px;
-  background: linear-gradient(135deg, var(--card-bg) 0%, var(--hover-bg) 100%);
+  min-height: 180px;
 }
 
 .bentoCardWide {
   grid-column: span 2;
-  min-height: 72px;
+  min-height: 96px;
 }
 
 .bentoLabel {
+  position: relative;
+  z-index: 1;
   font-weight: 700;
-  font-size: 1rem;
+  font-size: 1.02rem;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
 }
 
 .bentoDesc {
+  position: relative;
+  z-index: 1;
   font-size: 0.85rem;
-  opacity: 0.85;
+  opacity: 0.9;
   margin-top: 4px;
 }
 
 .bentoPrice {
+  position: relative;
+  z-index: 1;
   font-size: 0.9rem;
-  color: var(--link-color);
+  color: var(--accent);
   font-weight: 700;
   margin-top: 4px;
 }
@@ -129,9 +173,9 @@
   font-size: 1rem;
   font-weight: 700;
   color: #fff;
-  background: linear-gradient(90deg, #1976d2, #42a5f5);
+  background: linear-gradient(90deg, #1259ff, #3cc1ff);
   border: none;
-  border-radius: 12px;
+  border-radius: 14px;
   text-decoration: none;
   text-align: center;
 }
@@ -145,10 +189,10 @@
   padding: 12px 24px;
   font-size: 1rem;
   font-weight: 600;
-  color: var(--link-color);
-  background: var(--card-bg);
-  border: 2px solid var(--card-border);
-  border-radius: 12px;
+  color: var(--text-primary);
+  background: var(--surface-2);
+  border: 1px solid var(--card-border);
+  border-radius: 14px;
   text-decoration: none;
   text-align: center;
 }
