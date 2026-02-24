@@ -14,7 +14,11 @@ export function Header() {
   return (
     <header className={styles.header}>
       <Link to="/" className={styles.logoWrap}>
-        <img src="/images/logo.png" alt="НейроСинк" className={styles.logo} />
+        <img
+          src={`${import.meta.env.BASE_URL}images/logo-old-shop.png`}
+          alt="НейроСинк"
+          className={styles.logo}
+        />
       </Link>
       <nav className={styles.nav}>
         <a href={PHONE_TEL} className={styles.phone}>
@@ -24,11 +28,11 @@ export function Header() {
           Каталог
         </Link>
         <Link to="/favorites" className={styles.iconBtn} title="Избранное">
-          <span className={styles.heartIcon}>♡</span>
+          <span className={styles.iconLabel}>Избр.</span>
           {favCount > 0 && <span className={styles.badge}>{favCount}</span>}
         </Link>
         <Link to="/cart" className={styles.iconBtn} title="Корзина">
-          <span className={styles.cartIcon}>🛒</span>
+          <span className={styles.iconLabel}>Корз.</span>
           {cartCount > 0 && <span className={styles.badge}>{cartCount}</span>}
         </Link>
         <button
@@ -38,7 +42,7 @@ export function Header() {
           title={colorScheme === 'light' ? 'Тёмная тема' : 'Светлая тема'}
           aria-label="Переключить тему"
         >
-          {colorScheme === 'light' ? '🌙' : '☀️'}
+          {colorScheme === 'light' ? 'Тёмн.' : 'Светл.'}
         </button>
       </nav>
     </header>

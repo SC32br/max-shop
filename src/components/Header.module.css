@@ -57,7 +57,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 44px;
+  min-width: 44px;
+  padding: 0 10px;
   height: 44px;
   border: none;
   background: transparent;
@@ -88,20 +89,23 @@
   border-radius: 9px;
 }
 
-.heartIcon,
-.cartIcon {
-  font-size: 22px;
+.iconLabel {
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1;
 }
 
 .themeToggle {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 44px;
+  min-width: 44px;
+  padding: 0 10px;
   height: 44px;
   border: none;
   background: transparent;
-  font-size: 20px;
+  font-size: 12px;
+  font-weight: 700;
   cursor: pointer;
   border-radius: 50%;
 }

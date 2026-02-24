@@ -111,5 +111,5 @@ export function getProductById(id: string): CatalogProduct | undefined {
 
 /** Resolve image path for a key (file in public/images/products/) */
 export function getProductImagePath(imageKey: string): string {
-  return `/images/products/${imageKey}`
+  return `${import.meta.env.BASE_URL}images/products/${imageKey}`
 }
