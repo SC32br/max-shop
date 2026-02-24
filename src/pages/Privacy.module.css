@@ -1,0 +1,37 @@
+.main {
+  flex: 1;
+  padding: 24px 16px 40px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.title {
+  margin: 0 0 8px;
+  font-size: 1.75rem;
+  font-weight: 800;
+}
+
+.updated {
+  margin: 0 0 24px;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.section {
+  margin-bottom: 24px;
+}
+
+.section p {
+  margin: 0 0 12px;
+  line-height: 1.6;
+}
+
+.section a {
+  color: var(--link-color);
+}
+
+.h2 {
+  margin: 0 0 12px;
+  font-size: 1.15rem;
+  font-weight: 700;
+}

@@ -1,0 +1,158 @@
+.main {
+  flex: 1;
+  padding: 20px 16px 32px;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.title {
+  margin: 0 0 8px;
+  font-size: 2rem;
+  font-weight: 800;
+  opacity: 0;
+  transform: translateY(12px) scale(0.98);
+  transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+
+.titleVisible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.subtitle {
+  margin: 0 0 4px;
+  font-size: 1.1rem;
+  color: var(--link-color);
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 0.4s ease-out 0.1s, transform 0.4s ease-out 0.1s;
+}
+
+.subtitleVisible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.greeting {
+  margin: 0;
+  font-size: 1rem;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 0.4s ease-out 0.2s, transform 0.4s ease-out 0.2s;
+}
+
+.greetingVisible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .title,
+  .subtitle,
+  .greeting {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+.bento {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  max-width: 480px;
+  margin: 0 auto 28px;
+}
+
+.bentoCard {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 88px;
+  padding: 16px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 16px;
+  text-decoration: none;
+  color: var(--text-primary);
+  transition: box-shadow 0.2s, transform 0.15s;
+}
+
+.bentoCard:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+.bentoCardLarge {
+  grid-column: span 2;
+  min-height: 100px;
+  background: linear-gradient(135deg, var(--card-bg) 0%, var(--hover-bg) 100%);
+}
+
+.bentoCardWide {
+  grid-column: span 2;
+  min-height: 72px;
+}
+
+.bentoLabel {
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.bentoDesc {
+  font-size: 0.85rem;
+  opacity: 0.85;
+  margin-top: 4px;
+}
+
+.bentoPrice {
+  font-size: 0.9rem;
+  color: var(--link-color);
+  font-weight: 700;
+  margin-top: 4px;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 320px;
+  margin: 0 auto;
+}
+
+.primaryBtn {
+  display: block;
+  padding: 14px 24px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(90deg, #1976d2, #42a5f5);
+  border: none;
+  border-radius: 12px;
+  text-decoration: none;
+  text-align: center;
+}
+
+.primaryBtn:hover {
+  opacity: 0.95;
+}
+
+.secondaryBtn {
+  display: block;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--link-color);
+  background: var(--card-bg);
+  border: 2px solid var(--card-border);
+  border-radius: 12px;
+  text-decoration: none;
+  text-align: center;
+}
+
+.secondaryBtn:hover {
+  background: var(--hover-bg);
+}

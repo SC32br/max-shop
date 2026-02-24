@@ -1,0 +1,122 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: var(--header-bg, rgba(255, 255, 255, 0.95));
+  border-bottom: 1px solid var(--header-border, #eee);
+  backdrop-filter: blur(8px);
+}
+
+.logoWrap {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.logo {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.phone {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary, #111);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.phone:hover {
+  text-decoration: underline;
+}
+
+.navLink {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--link-color, #2196f3);
+  text-decoration: none;
+}
+
+.navLink:hover {
+  text-decoration: underline;
+}
+
+.iconBtn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: none;
+  background: transparent;
+  color: var(--text-primary, #111);
+  font-size: 20px;
+  text-decoration: none;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.iconBtn:hover {
+  background: var(--hover-bg, rgba(0, 0, 0, 0.06));
+}
+
+.badge {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 18px;
+  text-align: center;
+  color: #fff;
+  background: #e53935;
+  border-radius: 9px;
+}
+
+.heartIcon,
+.cartIcon {
+  font-size: 22px;
+}
+
+.themeToggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: none;
+  background: transparent;
+  font-size: 20px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.themeToggle:hover {
+  background: var(--hover-bg, rgba(0, 0, 0, 0.06));
+}
+
+.botLink {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--link-color, #2196f3);
+  text-decoration: none;
+}
+
+.botLink:hover {
+  text-decoration: underline;
+}

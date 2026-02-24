@@ -1,0 +1,153 @@
+.main {
+  flex: 1;
+  padding: 24px 16px 32px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.title {
+  margin: 0 0 12px;
+  font-size: 1.75rem;
+  font-weight: 800;
+}
+
+.intro,
+.resultIntro {
+  margin: 0 0 24px;
+  opacity: 0.9;
+}
+
+.primaryBtn {
+  display: block;
+  width: 100%;
+  padding: 14px 24px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(90deg, #1976d2, #42a5f5);
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  margin-bottom: 12px;
+}
+
+.link {
+  display: block;
+  text-align: center;
+  color: var(--link-color);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.progress {
+  margin: 0 0 8px;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.questionTitle {
+  margin: 0 0 20px;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.options {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.optionBtn {
+  width: 100%;
+  padding: 14px 20px;
+  font-size: 1rem;
+  text-align: left;
+  background: var(--card-bg);
+  border: 2px solid var(--card-border);
+  border-radius: 12px;
+  cursor: pointer;
+  color: var(--text-primary);
+}
+
+.optionBtn:hover {
+  border-color: var(--link-color);
+  background: var(--hover-bg);
+}
+
+.backBtn {
+  padding: 10px 20px;
+  font-size: 0.95rem;
+  background: none;
+  border: none;
+  color: var(--link-color);
+  cursor: pointer;
+}
+
+.resultList {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px;
+}
+
+.resultItem {
+  padding: 16px;
+  margin-bottom: 12px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+}
+
+.resultName {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+.resultName:hover {
+  color: var(--link-color);
+}
+
+.resultPrice {
+  display: block;
+  font-size: 1rem;
+  color: var(--link-color);
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.resultActions {
+  display: flex;
+  gap: 10px;
+}
+
+.detailBtn {
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+  text-decoration: none;
+  color: var(--text-primary);
+}
+
+.cartBtn {
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #fff;
+  background: var(--link-color);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.noResult {
+  margin: 0 0 20px;
+  opacity: 0.9;
+}

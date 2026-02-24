@@ -1,0 +1,14 @@
+How to run the shop (Windows)
+=============================
+
+1. Open project in Cursor.
+2. In the left sidebar: right-click folder "MAX_APP" -> "Reveal in File Explorer" (or "Open in File Explorer").
+3. In the opened folder, double-click: start.bat
+4. Do not close the black "Vite" window. Browser will open with the shop.
+
+If browser did not open: in the address bar (not search) type: http://127.0.0.1:5173/
+
+Troubleshooting
+---------------
+- "npm is not recognized": install Node.js from https://nodejs.org and restart PC.
+- Path not found in CMD: run start.bat from File Explorer (step 2-3), do not type paths manually.
