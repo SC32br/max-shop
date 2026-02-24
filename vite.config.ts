@@ -26,7 +26,7 @@ function spaFallback() {
 
 export default defineConfig({
   plugins: [react(), spaFallback()],
-  base: '/',
+  base: process.env.GITHUB_PAGES === 'true' ? '/max-shop/' : '/',
   resolve: {
     alias: { '@': path.resolve(__dirname, 'src') },
   },
