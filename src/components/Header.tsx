@@ -5,6 +5,7 @@ import { useTheme } from '@/context/ThemeContext'
 import { getBotUrl } from '@/config/platform'
 import { PHONE_TEL, PHONE_DISPLAY } from '@/config/constants'
 import styles from './Header.module.css'
+import logoUrl from '../../logo.png'
 
 export function Header() {
   const { count: cartCount } = useCart()
@@ -15,7 +16,7 @@ export function Header() {
     <header className={styles.header}>
       <Link to="/" className={styles.logoWrap}>
         <img
-          src={`${import.meta.env.BASE_URL}images/logo-old-shop.png`}
+          src={logoUrl}
           alt="НейроСинк"
           className={styles.logo}
         />
